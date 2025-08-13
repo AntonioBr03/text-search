@@ -1,0 +1,18 @@
+.highlight {
+  background-color: gold;
+  padding: 0 2px;
+  border-radius: 3px;
+}
+h1 {
+  font-size: 2rem;
+  margin-bottom: 2rem auto;
+  text-align: center;
+}
+
+input[type="text"] {
+  padding: 5px;
+  width: 50%;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
